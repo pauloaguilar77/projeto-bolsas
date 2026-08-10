@@ -29,3 +29,26 @@ body {
 a {
   text-decoration: none;
 }
+
+header{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  img{
+    width: 50px;
+  }
+  a{
+    color: #2b2b2b;
+  }
+  a:hover{
+    color: #038f26;
+  }
+nav{
+  display: flex;
+  gap: 20px;
+
+}
+  .logo{
+    width: 250px;
+  }
+}
