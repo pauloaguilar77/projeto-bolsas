@@ -147,7 +147,6 @@ nav{
 .redes img {
     width: 18px;
     height: 18px;
-    object-fit: contain;
 }
 
 .links {
@@ -173,8 +172,3 @@ nav{
     margin-top: 10px;
 }
 
-.final p {
-    font-size: 10px;
-    color: #555;
-    margin: 0;
-}
